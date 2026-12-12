@@ -62,4 +62,4 @@ PROPOSAL.md       problem statement and plan
 Issues and pull requests are welcome. Please open an issue first, create a feature branch, add a test for any bug you fix, and run `npm test` before opening a PR.
 
 ## License
-[MIT](LICENSE) © 2026 Muxammadeli Urgenchbaev
+[MIT](LICENSE) © 2026 Samandar Auyelov
