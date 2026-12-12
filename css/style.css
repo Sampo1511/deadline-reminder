@@ -1,0 +1,18 @@
+body { background: #f5f6fa; }
+
+.task-title { font-weight: 600; }
+.task-item.completed .task-title { text-decoration: line-through; color: #6c757d; }
+
+.badge-overdue  { background: #dc3545; }
+.badge-today    { background: #fd7e14; }
+.badge-soon     { background: #ffc107; color: #212529; }
+.badge-upcoming { background: #0d6efd; }
+.badge-completed{ background: #198754; }
+
+.task-item { gap: .75rem; }
+.task-actions .btn { padding: .15rem .5rem; font-size: .8rem; }
+
+@media (max-width: 575.98px) {
+  .task-item { flex-wrap: wrap; }
+  .task-actions { width: 100%; }
+}
